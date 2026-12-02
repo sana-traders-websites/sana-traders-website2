@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop wireless earbuds and neckbands at Sana Traders. Your Trust, Our Priority.">
+  <title>SANA TRADERS | Your Trust, Our Priority</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">PREMIUM AUDIO ACCESSORIES · DELIVERY AVAILABLE ACROSS PAKISTAN</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sana Traders home">
+      <span class="brand-mark">ST</span>
+      <span><strong>SANA <i>TRADERS</i></strong><small>Your Trust, Our Priority</small></span>
+    </a>
+    <nav>
+      <a href="#home">Home</a><a href="#products">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-open" id="cartOpen" aria-label="Open shopping cart">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">SOUND THAT MOVES WITH YOU</p>
+        <h1>Find your<br><em>sound.</em></h1>
+        <p class="hero-text">Everyday audio essentials, selected for your lifestyle. Explore our earbuds and neckband collection.</p>
+        <a class="gold-button" href="#products">EXPLORE PRODUCTS <span>↗</span></a>
+        <div class="hero-note"><span>✦</span> Your Trust, Our Priority</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit"></div>
+        <img src="images/earbuds-multi-colour.png" alt="Wireless earbuds in charging case">
+        <div class="floating-tag">SANA<br><b>TRADERS</b></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>✧</span><b>Carefully selected</b><small>Audio accessories</small></div>
+      <div><span>◇</span><b>Clear pricing</b><small>No hidden product prices</small></div>
+      <div><span>◉</span><b>WhatsApp ordering</b><small>Talk to us directly</small></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Shop <em>audio essentials</em></h2></div>
+        <p>Choose a product and add it to your cart.</p>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="brand-banner" id="about">
+      <div class="banner-symbol">ST</div>
+      <div><p class="eyebrow">A PROMISE BEHIND EVERY ORDER</p><h2>SANA TRADERS</h2><p>Your Trust, Our Priority. Thank you for choosing our store.</p></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">WE'RE HERE TO HELP</p><h2>Need help choosing?</h2><p>Message us on WhatsApp for product questions and order details.</p></div>
+      <a class="gold-button" href="https://wa.me/923296963148?text=Hello%20Sana%20Traders%2C%20I%20would%20like%20to%20ask%20about%20your%20products." target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">ST</span><span><strong>SANA <i>TRADERS</i></strong><small>Your Trust, Our Priority</small></span></a>
+    <div><a href="mailto:malishahid524@gmail.com">malishahid524@gmail.com</a><a href="https://wa.me/923296963148" target="_blank" rel="noopener">+92 329 6963148</a></div>
+    <small>© <span id="year"></span> Sana Traders. All rights reserved.</small>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head"><h2>Your cart</h2><button id="cartClose" aria-label="Close cart">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-bottom"><div class="total-line"><span>Total</span><strong id="cartTotal">Rs. 0</strong></div>
+      <button id="checkout" class="gold-button checkout-button">ORDER ON WHATSAPP ↗</button>
+      <small>You'll confirm availability and delivery details with us on WhatsApp.</small>
+    </div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
